@@ -1,0 +1,1 @@
+{"version":3,"file":"bundle.js","mappings":";;;;AAAA,MAAM,IAAI,GAAG,QAAQ;AACrB,MAAM,KAAK,GAAG,MAAM,OAAO,CAAC,GAAG,CAAC,OAAO,IAAI,EAAE,CAAC;AAC9C,KAAK,CAAC,CAAC,C","sources":["webpack://webpack/./src/index.js"],"sourcesContent":["const nome = 'Rafael';\r\nconst falar = () => console.log(`Olá ${nome}`);\r\nfalar();\r\n"],"names":[],"sourceRoot":""}
